@@ -1,0 +1,9 @@
+# Pinned versions tested on Windows 11, Python 3.12.
+# Install with:  .venv/Scripts/python -m pip install -r requirements.txt && .venv/Scripts/python -m pip install -e .
+# (or: .venv/Scripts/python -m pip install -e ".[dev]", which uses the looser ranges of pyproject.toml)
+qiskit==2.6.3
+qiskit-aer==0.18.4
+numpy==2.5.5
+matplotlib==3.11.2
+pylatexenc==2.11
+pytest==9.2.0

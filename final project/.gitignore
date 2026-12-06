@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+.ipynb_checkpoints/
+notebooks/*.nbconvert.ipynb
+.agent-loop/
+# outputs of the --quick mode (the full-run outputs in data/ and figures/ are committed)
+data/quick/
+figures/quick/
+# outputs of runs with a non-default --seed
+data/seed*/
+figures/seed*/
+# Course files (they stay on disk). If the GitHub repository is public, un-comment
+# the 4 lines below so they are not pushed; if it stays private, they can be committed.
+# final_project.pdf
+# Lab_2_5.ipynb
+# Lab_3_3.ipynb
+# Lecture_3_3.ipynb

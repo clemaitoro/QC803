@@ -1,0 +1,21 @@
+check,fault,k,data_error,weight,weight_mod_stab,outcome_flipped,logical_predicted,logical_aer
+6,X,0,X0 X1 X2 X3 X4 X5,6,0,0,I,I
+6,X,1,X1 X2 X3 X4 X5,5,1,0,I,I
+6,X,2,X2 X3 X4 X5,4,2,0,Z,Z
+6,X,3,X3 X4 X5,3,3,0,Z,Z
+6,X,4,X4 X5,2,2,0,Z,Z
+6,X,5,X5,1,1,0,I,I
+6,X,6,I,0,0,0,I,I
+6,Z,0,I,0,0,1,I,I
+6,Z,1,I,0,0,1,I,I
+6,Z,2,I,0,0,1,I,I
+6,Z,3,I,0,0,1,I,I
+6,Z,4,I,0,0,1,I,I
+6,Z,5,I,0,0,1,I,I
+6,Z,6,I,0,0,1,I,I
+0,X,0,I,0,0,1,I,I
+0,X,1,I,0,0,1,I,I
+0,X,2,I,0,0,1,I,I
+0,Z,0,Z0 Z1,2,0,0,I,I
+0,Z,1,Z1,1,1,0,I,I
+0,Z,2,I,0,0,0,I,I
